@@ -12,14 +12,17 @@ export default function App() {
         <Text style={styles.title}>M106: ALIENÍGENAS</Text>
         <Text style={styles.subtitle}>Tus Vecinos Microscópicos</Text>
       </View>
+
       <View style={styles.content}>
         <View style={styles.card}>
           <Text style={styles.cardTitle}>Vida Cotidiana</Text>
-          <Text style={styles.cardText}>Desde tu almohada hasta el teclado de tu laptop, el mundo está lleno de "Alienígenas" que comparten tu vida.</Text>
+          <Text style={styles.cardText}>Desde tu cama hasta tu cocina, compartes tu mundo con millones de "Alienígenas" invisibles. ¡No te asustes, la mayoría son inofensivos!</Text>
         </View>
       </View>
+
       <View style={styles.footer}>
         <Text style={styles.founderText}>"La vida está en todas partes."</Text>
+        <Text style={styles.founderName}>- Nando, Fundador</Text>
       </View>
     </ScrollView>
   );
@@ -34,9 +37,10 @@ const styles = StyleSheet.create({
   content: { padding: 30 },
   card: { backgroundColor: '#415a77', padding: 25, borderRadius: 15, borderLeftWidth: 5, borderLeftColor: '#e0e1dd' },
   cardTitle: { color: '#e0e1dd', fontWeight: 'bold', fontSize: 20, marginBottom: 10 },
-  cardText: { color: '#fff', fontSize: 16 },
+  cardText: { color: '#fff', fontSize: 16, lineHeight: 24 },
   footer: { padding: 40, alignItems: 'center' },
-  founderText: { color: '#778da9', fontSize: 14, fontStyle: 'italic' }
+  founderText: { color: '#778da9', fontSize: 14, fontStyle: 'italic' },
+  founderName: { color: '#666', fontSize: 12 }
 });
 
-registerRootComponent(App)
+registerRootComponent(App);
