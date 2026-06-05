@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Micropia Alienígenas",
+    "slug": "micropia-m106",
+    "version": "1.0.0",
+    "platforms": ["web"],
+    "web": { "bundler": "metro" }
+  }
+}
